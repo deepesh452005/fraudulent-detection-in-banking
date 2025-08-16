@@ -1,0 +1,501 @@
+Transaction_ID,Account_Number,Transaction_Date,Transaction_Amount,Merchant_Name,Transaction_Type,Category,City,Payment_Method,Customer_Age,Customer_Gender,Customer_Occupation,Customer_Income,Account_Balance,Transaction_Status,Fraud_Flag,Discount_Applied,Loyalty_Points_Earned
+2811,2811,2023-11-20 08:18:18,460.61,Rubio PLC,0,5,San Jose,5,60,1,Naval architect,110911.09,6117.9,2,0,0,155
+2317,2317,2024-06-06 14:05:43,2686.85,Smith-Morris,1,9,San Diego,2,69,1,Technical sales engineer,35280.22,14631.7,3,0,1,105
+5086,5086,2023-02-17 00:53:40,2415.9,Cunningham-Heath,1,2,San Jose,4,58,1,Editorial assistant,36985.25,19507.78,2,1,0,303
+3085,3085,2024-11-17 23:11:35,4003.25,Lopez-Hernandez,0,5,Phoenix,5,59,3,Land/geomatics surveyor,72356.17,5967.57,3,1,0,311
+3040,3040,2024-03-09 13:47:12,1476.27,"Wilson, Cooley and Mills",0,11,Dallas,3,43,1,Learning disability nurse,29978.17,3887.0,3,0,0,94
+3283,3283,2023-10-08 23:16:41,1538.89,Johnson Ltd,1,1,New York,1,25,2,Chief Strategy Officer,133248.62,4838.55,1,1,1,334
+965,965,2024-04-30 04:54:47,546.19,"Woodard, Ramirez and Jones",0,6,New York,3,28,3,Clinical embryologist,91960.02,16741.73,2,1,1,473
+3160,3160,2024-05-16 17:26:14,3706.02,"Yates, Long and Wilson",0,2,San Antonio,1,24,1,Lobbyist,146087.31,4205.3,3,0,1,93
+492,492,2023-02-23 08:09:40,1101.01,"Graham, Taylor and Cook",0,9,Los Angeles,1,68,2,Legal secretary,70568.84,8208.59,1,1,1,151
+4564,4564,2024-10-21 01:08:17,3194.93,Nguyen PLC,1,3,Los Angeles,4,42,1,Astronomer,89295.03,9695.72,3,1,0,433
+2813,2813,2023-12-20 13:09:40,1781.94,Allen-Smith,0,12,San Jose,1,40,2,"Education officer, community",105483.36,11136.11,1,0,0,57
+5360,5360,2024-07-15 13:34:35,759.92,Anderson Inc,1,1,Chicago,2,43,2,Early years teacher,65064.49,4129.91,1,0,1,149
+34,34,2023-12-22 11:55:43,4865.71,"Wilson, Obrien and Mcdonald",0,6,Chicago,4,29,3,IT trainer,112682.43,8386.36,3,0,0,291
+2852,2852,2024-07-26 02:23:49,3417.65,Keller-Henry,1,6,Los Angeles,3,34,1,Immigration officer,105207.38,345.01,1,1,1,375
+3113,3113,2024-09-15 09:25:16,2615.2,King Group,1,2,San Jose,3,67,3,Financial controller,60821.74,16163.55,3,0,0,150
+5028,5028,2024-01-13 08:59:06,35.63,Lang-Cole,1,5,San Antonio,5,55,1,Herpetologist,117957.82,4979.47,1,0,0,133
+4710,4710,2023-04-13 19:18:09,2253.06,Avery LLC,0,6,San Jose,5,63,2,Advertising art director,90299.99,10350.44,3,0,1,462
+3966,3966,2024-03-03 07:00:49,2820.21,Medina-Mullins,1,8,Phoenix,1,48,3,Race relations officer,139831.42,8531.02,1,0,0,290
+5189,5189,2023-01-21 08:42:42,3249.01,Rivera and Sons,1,4,Phoenix,4,56,3,"Engineer, electronics",87766.32,5325.26,3,0,0,49
+3307,3307,2024-08-12 08:14:10,1585.34,Lee-Frazier,0,9,Dallas,1,55,1,Corporate treasurer,38416.98,1743.87,1,1,0,340
+2171,2171,2024-06-24 16:59:09,4497.06,Phelps and Sons,0,14,Phoenix,4,66,3,Multimedia specialist,95759.01,4920.51,3,1,0,445
+5113,5113,2023-03-16 23:46:16,2889.91,Jensen-Waters,0,10,Phoenix,4,39,2,"Administrator, Civil Service",117432.99,8260.43,1,1,0,423
+3310,3310,2023-10-10 22:01:38,2440.47,Wise Inc,0,11,Dallas,1,24,2,"Exhibitions officer, museum/gallery",55777.58,12465.43,1,0,1,82
+1394,1394,2024-02-22 20:32:26,1283.34,Thomas-Smith,1,11,Philadelphia,2,32,1,Health service manager,121504.41,11286.37,1,1,1,136
+3883,3883,2023-11-24 10:23:16,3667.47,Kerr-Johnson,1,4,Phoenix,2,19,2,"Scientist, product/process development",127906.21,13086.78,2,1,1,412
+1195,1195,2024-06-30 11:16:21,1627.22,Ingram-Thomas,1,9,San Antonio,3,22,3,Illustrator,84008.22,8946.8,2,0,1,76
+85,85,2025-01-04 16:44:23,2000.01,Pitts-Garcia,0,14,San Diego,1,60,2,Building surveyor,139242.01,12576.79,1,1,1,151
+978,978,2024-06-01 01:35:37,4731.58,"Carroll, Rosario and Mitchell",0,5,Dallas,3,69,3,Forensic psychologist,138960.62,9486.14,1,1,1,3
+712,712,2024-01-18 09:11:31,3500.17,Burns-Powers,1,1,Dallas,2,44,1,Insurance underwriter,48751.03,6595.03,1,0,1,279
+1296,1296,2024-04-05 16:41:49,2977.23,"Strickland, Collins and Sanders",0,2,San Diego,3,36,3,Chartered legal executive (England and Wales),84887.87,11000.38,2,0,1,9
+3406,3406,2023-06-05 14:43:31,1656.37,"Gonzales, Mckenzie and Mccoy",1,10,Philadelphia,1,32,2,Landscape architect,148209.77,9161.35,3,1,1,168
+297,297,2023-08-09 04:35:51,2141.3,Armstrong Ltd,0,6,Philadelphia,4,35,3,Geographical information systems officer,141582.2,14433.23,1,1,1,443
+1993,1993,2024-11-11 09:55:27,1449.87,Smith-Marshall,1,2,Philadelphia,3,41,3,"Engineer, control and instrumentation",108010.18,11643.88,1,1,0,373
+1211,1211,2024-02-18 08:40:17,574.56,English LLC,0,1,Dallas,4,66,1,Surgeon,90774.61,13268.29,1,0,0,126
+1500,1500,2025-01-06 14:40:56,4006.47,"Evans, Snow and Kim",1,2,San Jose,3,41,2,Transport planner,145501.03,5428.64,1,0,0,222
+1733,1733,2023-07-05 01:42:21,4206.63,Riley Ltd,1,6,New York,2,48,1,"Engineer, electronics",57499.55,3711.02,1,1,0,67
+5041,5041,2023-08-10 20:01:29,2410.07,Hines LLC,1,4,Chicago,3,31,1,Contractor,77665.15,13471.03,2,0,0,132
+240,240,2023-08-16 15:09:53,3098.81,"Lyons, Ware and Johnson",1,13,Houston,5,68,3,Systems developer,47152.58,4835.38,3,0,0,410
+4081,4081,2023-03-01 21:14:09,1924.71,Fox Ltd,1,8,Phoenix,1,45,2,"Engineer, energy",50656.82,4922.5,3,0,1,395
+9,9,2024-07-13 05:44:00,2112.5,White-Frederick,0,3,San Antonio,2,26,2,"Copywriter, advertising",29735.99,16876.33,3,1,0,462
+1527,1527,2025-01-16 01:18:18,1312.57,Black-Nash,1,10,Dallas,1,27,1,Health and safety inspector,59180.79,17805.2,1,1,1,110
+1539,1539,2023-01-26 20:54:13,443.51,"Cisneros, Reed and Drake",1,14,San Antonio,4,43,3,Chartered certified accountant,109712.99,14509.34,3,1,1,386
+1567,1567,2024-07-24 06:48:50,2630.85,Byrd-Johnson,0,2,Dallas,3,61,1,Artist,61008.6,8449.44,1,1,1,244
+3863,3863,2025-01-05 10:31:29,2695.4,Wilson LLC,0,3,Dallas,1,38,3,"Surveyor, commercial/residential",124130.61,2497.78,2,0,0,312
+2700,2700,2024-10-29 21:20:48,1279.3,Schultz Inc,1,12,New York,5,18,1,Geophysicist/field seismologist,44260.31,9556.93,3,1,0,201
+3892,3892,2023-08-13 09:12:35,3072.11,Banks-Rodriguez,1,2,Houston,5,65,3,Writer,128917.24,17128.85,1,0,1,323
+1544,1544,2024-06-13 05:48:37,329.37,"Edwards, Rangel and Welch",0,14,San Antonio,1,43,2,"Librarian, academic",44011.36,1126.33,1,1,1,442
+2733,2733,2023-08-09 05:55:52,4225.01,Rice-Reyes,1,12,Phoenix,5,56,1,Industrial/product designer,114544.59,15477.36,1,1,0,452
+3705,3705,2023-02-28 04:00:11,1662.76,Brown-Snow,0,1,Phoenix,3,67,2,Counsellor,143450.27,6255.65,2,0,0,454
+1877,1877,2023-07-08 11:18:16,3465.38,Reynolds-Collins,0,3,San Diego,5,26,2,Equities trader,78473.31,11823.38,1,0,0,23
+4032,4032,2023-06-24 14:36:52,2892.05,Martin Inc,0,7,Dallas,5,39,2,"Restaurant manager, fast food",141661.66,2043.61,1,1,0,243
+2858,2858,2024-03-24 15:53:12,178.07,Chan-Mejia,1,9,San Jose,2,50,1,"Development worker, international aid",58679.29,853.68,2,0,1,323
+5011,5011,2024-09-27 09:00:14,124.81,"Meyers, Fields and Jacobs",1,7,Houston,1,21,3,"Horticulturist, commercial",42045.39,10691.06,3,0,0,302
+5098,5098,2023-10-26 07:33:59,667.92,"Boyle, Ortiz and Ramos",1,8,Chicago,1,18,3,Archaeologist,81181.83,17971.11,3,1,0,249
+2378,2378,2024-04-14 15:50:09,990.64,Smith-Johnson,1,1,San Diego,1,54,1,"Investment banker, operational",56700.18,10047.52,2,0,1,217
+4100,4100,2024-07-26 13:18:13,185.13,Galloway Group,0,9,New York,4,39,3,"Nurse, adult",55575.07,16844.55,1,1,0,140
+2105,2105,2024-05-10 20:57:53,4234.25,Burch-Figueroa,0,5,San Antonio,2,67,2,Medical illustrator,141662.12,15587.2,3,1,1,128
+4921,4921,2024-04-01 16:12:25,754.7,Anderson-Salazar,0,1,Los Angeles,2,57,1,"Engineer, communications",116219.53,10559.73,1,1,1,270
+472,472,2023-12-08 23:54:08,2715.34,Smith PLC,0,8,New York,1,21,1,Web designer,83809.51,3389.84,1,0,0,455
+5200,5200,2023-09-03 10:44:59,2956.9,Fuller LLC,1,4,New York,5,35,2,"Pharmacist, community",82525.21,7483.43,1,0,0,159
+2514,2514,2024-02-09 10:37:05,1848.51,Johnson-Price,1,3,New York,2,58,1,Animator,69083.77,15353.88,2,1,1,295
+352,352,2024-09-28 04:43:33,2683.4,"Murray, Martin and Chavez",1,11,Houston,3,31,1,Police officer,30490.63,12615.64,3,1,1,403
+2592,2592,2023-01-27 04:01:25,3142.26,"Burns, Ayers and Brown",0,9,New York,2,35,3,"Designer, industrial/product",51995.61,16859.16,3,1,0,119
+374,374,2023-09-21 20:47:01,3354.79,Brown-Robertson,1,8,Phoenix,4,35,1,Waste management officer,114140.67,13110.67,1,0,0,370
+2520,2520,2024-04-08 05:08:33,3656.01,Lee Inc,0,4,Los Angeles,3,68,1,"Editor, commissioning",22154.45,1877.72,1,0,0,443
+2821,2821,2023-11-19 19:30:16,3741.65,Serrano Ltd,1,7,Chicago,1,62,2,"Engineer, agricultural",101452.58,10290.61,1,0,1,321
+2499,2499,2023-03-24 02:44:24,3558.42,Howard and Sons,1,8,New York,4,30,2,"Doctor, general practice",79725.54,1024.65,1,0,1,198
+2657,2657,2024-07-02 15:56:40,2684.27,"Graham, Moore and Burns",0,3,Philadelphia,2,38,1,TEFL teacher,43176.59,18762.67,1,0,0,7
+4351,4351,2023-11-13 21:45:42,5.46,Sheppard Inc,0,8,San Jose,1,19,2,Art gallery manager,107252.52,10825.57,3,0,1,431
+133,133,2024-10-19 00:09:06,4390.66,"Sheppard, Thompson and Golden",0,13,Houston,5,68,1,Artist,20151.3,267.16,2,1,0,392
+4911,4911,2024-10-09 02:36:17,1923.52,"Stanley, Garcia and Blackburn",1,11,San Jose,2,49,3,Dealer,131362.18,13357.52,1,0,0,465
+799,799,2023-08-26 14:46:21,2541.15,Jones Inc,0,7,Dallas,4,51,1,Housing manager/officer,124834.87,18284.38,1,0,1,407
+556,556,2023-07-21 18:48:29,3004.06,Norton Inc,0,11,Dallas,5,68,3,Further education lecturer,30538.29,9584.84,2,0,1,194
+1840,1840,2024-05-09 02:48:50,4915.05,"Young, Olsen and Williams",0,4,Dallas,3,48,3,Tourist information centre manager,87294.93,14390.17,1,1,0,221
+813,813,2023-11-05 00:35:52,947.32,Tanner-Baird,1,2,Houston,1,33,2,Biomedical scientist,21862.14,970.81,2,1,1,160
+4242,4242,2024-12-17 04:43:30,4247.7,"Murphy, Williams and Griffith",0,13,Dallas,4,41,1,"Horticulturist, amenity",77984.86,17083.0,3,0,0,382
+1861,1861,2024-09-05 14:15:41,4135.81,"Gomez, Padilla and Irwin",1,1,Dallas,3,51,3,Legal secretary,76345.78,13446.75,3,0,0,309
+249,249,2024-11-07 18:06:05,3360.09,"Williams, Carter and Wheeler",1,10,San Diego,2,19,1,English as a foreign language teacher,143040.91,5438.11,2,1,1,3
+2922,2922,2023-08-17 03:26:17,1166.95,"Silva, Herman and Day",1,9,San Jose,4,51,3,"Horticulturist, amenity",144512.48,3185.57,1,1,1,473
+1774,1774,2024-03-16 20:56:48,1747.27,Dalton PLC,1,2,Los Angeles,1,30,3,Textile designer,82747.81,14473.11,1,0,0,278
+498,498,2024-11-07 00:40:21,829.4,Pearson-Rodriguez,1,4,Dallas,5,63,2,Applications developer,59382.58,16397.0,1,0,1,164
+5166,5166,2024-12-06 21:26:18,1162.31,Lewis LLC,1,8,San Antonio,2,48,3,Cabin crew,149114.76,6642.7,1,1,0,400
+4247,4247,2023-04-21 08:14:00,2812.88,Contreras-Dominguez,0,10,Houston,3,40,2,"Engineer, land",48378.91,17894.28,2,0,0,392
+1434,1434,2023-09-25 22:09:25,3143.14,Suarez-West,1,10,San Jose,2,54,3,Hydrogeologist,63637.66,17379.21,3,1,1,488
+2421,2421,2024-03-29 22:00:40,2450.76,Moore-Haley,1,5,Phoenix,3,70,3,Acupuncturist,36001.53,10741.11,1,1,1,169
+812,812,2024-04-03 01:04:52,1612.28,"Norman, Perry and Bauer",1,5,New York,3,39,2,Garment/textile technologist,95718.54,8349.98,3,1,0,68
+1033,1033,2024-09-14 08:26:16,3306.98,"Gibbs, Allison and Obrien",0,10,Philadelphia,1,32,2,Dentist,141268.8,1121.26,3,0,1,74
+440,440,2023-12-28 17:21:27,4008.08,Richardson-Brown,0,4,Los Angeles,3,53,3,"Exhibitions officer, museum/gallery",22977.7,5137.07,2,0,0,186
+4396,4396,2023-08-13 12:32:37,515.86,Valentine and Sons,0,8,Chicago,2,54,1,Water quality scientist,137704.84,14549.94,2,0,0,118
+2916,2916,2024-01-19 02:29:36,4940.09,Valenzuela-Kramer,1,7,San Antonio,1,68,2,Video editor,37460.06,18478.24,3,1,0,466
+5282,5282,2023-08-16 16:24:42,427.89,Mckenzie-Barnes,1,12,San Jose,2,68,3,Equities trader,102191.46,1985.88,2,1,0,265
+3257,3257,2023-01-30 19:09:24,181.42,Campbell-Leonard,1,9,Philadelphia,3,41,3,Quality manager,108741.97,17707.48,2,0,1,44
+4161,4161,2023-02-17 17:33:23,2385.39,Carlson and Sons,0,8,San Jose,2,34,2,"Administrator, sports",112014.36,18525.36,2,0,0,251
+945,945,2023-06-14 14:31:27,1696.88,"Jones, Bentley and Mitchell",0,5,New York,3,60,3,Chief of Staff,132689.43,3902.44,1,1,0,261
+4508,4508,2023-08-30 11:54:29,2697.09,Lopez-Hughes,0,7,Houston,4,42,1,"Pilot, airline",48190.62,6520.0,3,1,1,41
+24,24,2023-11-06 21:11:36,781.62,Wright PLC,0,8,Los Angeles,4,37,2,"Conservation officer, historic buildings",60739.3,1139.36,1,0,1,387
+3434,3434,2024-08-19 06:48:38,856.71,Daniels-Salas,1,3,Dallas,4,28,1,"Nurse, mental health",40092.13,7029.89,1,1,1,38
+5234,5234,2023-06-01 23:54:57,2891.77,Walker and Sons,1,12,Phoenix,3,67,1,Editorial assistant,80291.05,16703.24,1,0,1,449
+926,926,2023-10-08 22:31:08,1548.12,Lozano Ltd,0,2,San Jose,3,44,1,Building control surveyor,34176.41,15787.71,1,1,1,444
+2379,2379,2024-06-25 21:58:55,2963.05,Nguyen-Chavez,1,10,Dallas,1,52,2,Charity officer,88984.09,1446.99,3,1,0,100
+1189,1189,2023-02-03 20:31:18,2880.92,Bryan Group,0,14,Chicago,5,58,1,"Engineer, technical sales",138246.69,2000.01,3,0,1,444
+1742,1742,2023-08-30 22:22:25,3454.05,Valentine-Ayers,0,5,Los Angeles,4,45,1,Field trials officer,136051.95,3815.36,1,0,1,91
+4241,4241,2024-01-19 00:06:08,4977.83,Bailey-Brown,1,4,San Antonio,3,50,3,Osteopath,134725.21,11186.54,3,1,0,30
+4973,4973,2023-11-30 04:46:01,1499.98,"Anderson, Andrade and Herrera",0,1,San Diego,1,64,1,Medical illustrator,53061.52,6529.2,1,1,0,490
+4583,4583,2023-07-14 06:33:02,3630.71,Davis-Mitchell,0,7,Houston,2,34,1,"Research officer, government",23250.93,17977.45,1,1,0,215
+3183,3183,2024-06-19 14:50:26,623.74,Scott-Hernandez,0,9,San Diego,5,22,2,Engineering geologist,143138.2,14743.07,1,0,0,484
+16,16,2023-10-16 19:58:34,2726.98,Haney-Phillips,0,1,Chicago,3,66,1,Animal nutritionist,92726.84,17397.16,2,0,0,480
+2146,2146,2024-08-15 06:16:33,4240.1,Guzman-Pugh,1,10,Chicago,5,67,1,Pension scheme manager,140029.42,14968.76,1,0,0,351
+80,80,2024-12-12 00:11:43,1236.9,Thompson-Brown,0,11,San Diego,1,33,2,Press photographer,133511.16,4044.12,1,0,0,473
+3730,3730,2023-05-14 17:09:30,4015.07,"Bradford, Morgan and Frazier",0,5,Dallas,3,35,3,Midwife,25106.08,8498.83,3,1,0,7
+3124,3124,2023-07-09 19:31:13,2680.49,"Cox, Vance and Henry",1,3,San Jose,4,61,2,Textile designer,27172.08,5335.58,2,0,0,266
+3859,3859,2023-10-20 21:48:09,3035.11,Bell-Harris,1,13,Philadelphia,3,22,2,"Social research officer, government",37725.89,19012.91,3,0,1,285
+4297,4297,2023-12-08 04:50:34,4827.8,Arnold-Weber,1,1,Philadelphia,1,46,2,Local government officer,84960.68,11205.69,3,1,0,359
+4051,4051,2023-08-08 15:50:56,1854.21,"Moore, Weaver and Walter",1,3,San Jose,4,50,3,Theatre director,118670.28,8749.45,1,0,1,308
+3208,3208,2023-01-25 12:34:26,49.45,Moore PLC,1,7,New York,2,42,1,"Engineer, biomedical",82775.0,2975.43,1,0,1,241
+997,997,2024-11-17 20:52:47,1855.8,Lopez-Peterson,1,12,Los Angeles,1,47,1,Systems analyst,33353.98,18918.01,1,0,0,36
+2365,2365,2024-07-22 21:44:45,4919.58,"Carrillo, Brewer and Miller",0,3,Chicago,1,56,1,Horticultural consultant,97069.49,12281.86,2,1,1,319
+3209,3209,2023-04-22 12:53:18,4558.02,"Santana, Smith and Perez",0,5,San Antonio,2,56,3,"Engineer, civil (consulting)",135978.48,18200.52,3,0,1,276
+3876,3876,2023-06-20 22:06:08,2719.63,"Davis, Duncan and Barton",1,2,Houston,4,29,2,Nutritional therapist,55503.57,10665.85,2,0,1,199
+1096,1096,2023-08-28 10:11:57,3695.29,"Greene, Dixon and Terrell",0,9,Phoenix,2,32,3,Psychotherapist,70049.47,723.25,1,1,0,268
+839,839,2023-03-17 06:19:48,2350.11,Kline LLC,1,12,Houston,2,29,3,"Engineer, materials",129094.33,4494.89,1,1,1,271
+684,684,2023-01-27 23:06:55,379.95,Wells LLC,1,5,Houston,5,20,3,Health and safety inspector,68177.78,119.43,2,0,0,97
+3936,3936,2025-01-10 13:14:04,2511.68,Lutz-Harris,1,3,New York,3,68,2,"Restaurant manager, fast food",110978.11,3756.51,2,1,1,195
+2866,2866,2024-03-29 12:08:40,690.49,Reed LLC,1,14,Phoenix,3,43,1,Artist,74099.32,12141.98,2,1,1,320
+3333,3333,2024-10-07 03:37:02,956.93,Ball-Wright,1,2,Phoenix,1,70,2,"Accountant, chartered management",65215.68,12738.61,2,1,0,301
+1056,1056,2024-11-09 23:09:42,308.82,Jones-Olson,1,5,Dallas,2,19,1,Training and development officer,26979.36,2799.42,2,0,1,251
+600,600,2024-05-24 11:47:01,4740.57,Jordan Group,1,13,Chicago,5,58,1,"Engineer, broadcasting (operations)",32308.0,10937.46,2,0,0,450
+2986,2986,2025-01-11 20:12:51,1329.74,Martin PLC,0,2,Dallas,5,68,2,Audiological scientist,90716.54,439.65,2,1,1,36
+2621,2621,2024-09-27 07:40:46,4773.58,Brown Inc,0,8,San Antonio,2,48,3,"Programmer, multimedia",57838.47,18556.86,1,1,0,133
+2590,2590,2023-10-11 23:42:49,2203.3,"Patrick, Rogers and Bartlett",0,14,New York,2,60,3,Horticultural consultant,131812.54,8400.67,3,0,1,69
+1666,1666,2023-09-05 01:04:19,4412.29,Kelly-Howard,1,1,Dallas,5,22,1,Radiation protection practitioner,44006.57,1705.25,3,0,0,410
+2442,2442,2023-02-09 13:27:19,2690.36,Scott and Sons,1,12,San Antonio,2,67,2,Town planner,50604.83,17428.84,3,0,1,37
+469,469,2024-11-11 01:21:10,3533.56,Ruiz and Sons,1,6,Philadelphia,4,30,1,Health promotion specialist,92699.53,8661.1,2,0,1,107
+1225,1225,2024-11-26 22:17:50,3865.38,"Romero, Hall and Phillips",0,8,Houston,5,45,2,"Therapist, nutritional",99272.64,12877.32,3,1,0,97
+168,168,2023-02-08 16:24:43,3346.54,Davis-Williams,1,7,Los Angeles,4,65,2,Operational researcher,73217.58,11287.42,3,1,0,5
+4162,4162,2023-10-13 02:49:04,1770.92,Sanford-Clark,1,1,Dallas,1,29,3,Architect,128194.94,8504.43,3,0,1,423
+4111,4111,2023-11-02 08:33:00,347.74,"Deleon, Baker and Oconnor",0,6,Chicago,2,22,1,"Pharmacist, hospital",47606.57,9370.47,1,1,0,491
+1814,1814,2024-05-24 14:24:32,2389.86,"Ferguson, Pennington and Roth",0,3,Los Angeles,1,22,3,Management consultant,95468.79,19061.8,1,1,1,429
+3544,3544,2024-06-13 15:07:08,3511.97,Medina Ltd,1,7,New York,3,66,2,General practice doctor,48154.89,11336.55,3,1,1,33
+2747,2747,2024-08-31 14:00:59,3803.61,Perez LLC,1,7,New York,3,39,2,Optometrist,145778.26,7886.7,1,0,0,16
+1616,1616,2024-09-05 17:24:16,3196.76,"Macias, Ruiz and Martin",1,4,San Jose,4,44,2,Broadcast engineer,139780.11,4983.46,2,0,0,333
+372,372,2024-02-26 07:40:41,3598.55,Kim-Moyer,0,13,Dallas,4,54,2,"Accountant, chartered public finance",38502.37,19755.89,1,0,1,213
+5012,5012,2024-12-01 12:50:24,3129.18,"Wright, Brown and Williams",1,10,New York,5,44,3,Dancer,111722.36,13389.92,3,1,1,130
+3011,3011,2025-01-11 10:56:20,854.68,Dixon Ltd,0,3,San Antonio,2,42,3,Ambulance person,33581.56,8470.25,3,1,0,182
+1863,1863,2023-10-14 10:43:02,438.26,Reyes-Davis,0,2,Chicago,1,37,2,"Surveyor, minerals",25533.44,13309.62,1,1,1,479
+3306,3306,2023-08-06 07:55:17,2290.57,Stanley-Ward,1,14,San Antonio,4,33,3,Meteorologist,55117.51,9527.99,2,0,1,497
+2174,2174,2024-01-24 14:18:47,4644.19,Willis-Mooney,1,9,Dallas,2,18,2,Food technologist,133181.74,8939.86,1,1,0,198
+4880,4880,2023-09-09 05:22:18,2309.43,Allison-King,1,8,New York,2,40,2,Structural engineer,101125.26,5557.41,3,0,0,372
+2241,2241,2023-09-07 20:09:23,4526.51,"Key, Leonard and Miller",0,1,San Diego,2,61,2,Secondary school teacher,126568.35,5137.99,3,0,1,356
+231,231,2023-12-08 08:22:01,405.16,"Torres, Keller and Hartman",1,6,Los Angeles,3,44,1,"Administrator, education",97162.11,3120.08,3,1,1,344
+2586,2586,2023-03-20 20:52:40,718.55,Williams-Hill,0,6,Chicago,4,44,1,Illustrator,38731.18,18053.75,2,1,0,72
+1721,1721,2023-02-10 21:21:29,3441.78,"Michael, Warren and Fletcher",0,13,San Jose,1,47,3,Civil Service fast streamer,78113.66,17342.99,2,1,1,212
+3064,3064,2023-08-17 03:50:48,3762.41,Vega-Zuniga,0,1,San Antonio,5,59,1,Ranger/warden,123984.58,3230.22,1,1,1,401
+4160,4160,2023-11-29 18:01:48,4657.32,Sherman-Lopez,0,5,Philadelphia,3,65,3,Health visitor,43300.17,1218.96,2,0,1,302
+3701,3701,2024-09-03 00:55:43,2687.49,Miller-Yang,1,3,San Jose,4,21,2,Office manager,141841.23,16873.79,2,0,1,484
+169,169,2024-11-13 05:58:34,1075.11,"Roberts, Cox and Wang",0,8,New York,1,33,3,Economist,108934.91,4077.43,3,1,1,203
+3380,3380,2024-08-04 19:51:44,769.87,"Johnson, Cohen and Hurst",1,14,San Antonio,1,56,1,Chief Operating Officer,67450.83,3579.78,1,1,0,144
+2228,2228,2023-11-01 17:28:34,2246.97,Morgan and Sons,0,13,San Diego,3,67,1,Barrister's clerk,127699.07,12946.33,3,1,1,143
+747,747,2023-08-23 03:37:04,4068.76,Parker and Sons,0,14,San Antonio,1,18,2,"Engineer, drilling",133937.56,10461.24,2,0,0,333
+4449,4449,2024-03-23 14:57:56,1384.12,"Wagner, Frederick and Horn",1,1,New York,2,55,2,Press sub,145705.98,3451.21,3,1,1,62
+2096,2096,2023-08-30 19:44:06,3975.9,Franco Ltd,0,14,Dallas,4,49,2,Garment/textile technologist,75653.87,10981.23,1,0,1,354
+1895,1895,2023-11-13 06:03:17,2082.15,"Coleman, Reed and Taylor",1,4,Phoenix,4,25,2,Herbalist,39356.91,4776.81,1,1,1,12
+1058,1058,2023-11-24 14:08:01,2011.08,Villa-Schmitt,1,10,New York,2,56,1,Purchasing manager,140950.15,17000.36,3,1,1,405
+3077,3077,2023-02-07 22:51:24,2376.75,Elliott-Steele,0,1,Dallas,3,38,2,Patent attorney,79311.85,19455.58,2,0,0,365
+280,280,2023-02-20 23:12:13,3026.12,"Wood, Montoya and Gibson",1,10,Chicago,3,25,3,Camera operator,135340.87,16689.75,3,1,1,79
+334,334,2024-11-27 11:18:27,544.94,"Franklin, Reyes and Pitts",1,9,San Jose,2,59,1,"Engineer, civil (consulting)",48723.29,326.99,2,1,0,28
+1339,1339,2024-10-21 08:28:15,3743.94,"Castaneda, Murray and Wilson",1,11,Chicago,2,42,1,Catering manager,115595.75,17316.24,2,0,0,453
+81,81,2023-08-20 17:50:10,2809.03,Wilcox-Hunt,1,8,Phoenix,4,45,2,Ecologist,83631.46,11475.91,3,0,1,370
+3750,3750,2023-10-21 05:31:16,3877.16,Cooper PLC,0,1,Chicago,4,43,1,Therapeutic radiographer,47084.56,2266.1,1,1,0,400
+2457,2457,2024-02-29 22:02:38,4948.93,Moore-Reid,0,14,Los Angeles,1,49,2,"Accountant, chartered certified",45605.82,8525.36,1,1,1,86
+2283,2283,2024-01-03 11:06:19,4083.39,"Bowman, Nguyen and Rose",1,12,Chicago,1,53,2,Catering manager,66142.62,4679.28,3,1,1,99
+4311,4311,2023-09-11 10:21:28,136.69,Ramirez Inc,1,9,Chicago,4,42,3,Acupuncturist,78201.43,7690.19,1,0,0,27
+423,423,2023-09-04 13:24:44,976.2,"Williams, Burton and Martin",0,5,Dallas,5,36,1,Art therapist,44165.38,4716.34,2,0,1,163
+3916,3916,2023-09-24 05:36:14,3520.16,"Thompson, Davis and Roberts",1,1,San Antonio,1,52,1,Event organiser,130482.87,9219.99,2,0,0,428
+5075,5075,2023-08-22 03:43:51,1192.02,Bates-Johnson,1,6,San Jose,4,46,3,Museum/gallery exhibitions officer,42283.71,507.36,2,0,0,425
+506,506,2023-03-20 03:29:22,3215.53,Hoffman LLC,1,4,Dallas,5,37,3,Ship broker,125987.47,18674.76,3,0,0,37
+5233,5233,2023-11-26 11:44:15,1952.96,Perry-Miller,0,8,San Jose,2,22,1,Insurance broker,79499.08,8749.7,2,1,0,467
+1653,1653,2023-07-02 04:26:49,3816.79,Green-Owens,1,10,Los Angeles,1,31,1,Estate manager/land agent,68717.21,12732.14,1,0,1,319
+3955,3955,2023-08-17 08:39:43,220.51,Chambers Ltd,0,4,San Diego,4,30,3,"Geologist, wellsite",124013.05,1297.81,3,1,1,344
+1913,1913,2023-02-10 01:08:24,753.51,"Bryant, Garcia and Lee",0,8,Chicago,2,18,2,"Nurse, learning disability",127222.55,12976.41,1,1,0,72
+4230,4230,2024-10-09 15:56:45,503.85,Rodriguez Group,0,6,Philadelphia,3,56,1,Microbiologist,27328.67,1154.75,2,0,0,100
+890,890,2024-06-19 01:22:09,2939.92,"Reed, Parker and Simpson",1,3,Houston,3,41,2,Clinical molecular geneticist,95224.79,13462.33,3,0,0,302
+3198,3198,2023-04-08 15:12:50,2863.43,Ruiz Group,1,3,Dallas,3,54,2,Animal technologist,105749.75,6128.84,2,1,0,15
+2895,2895,2024-08-09 06:26:11,4082.34,Franklin-Smith,1,9,Houston,4,64,1,Building services engineer,111519.91,9604.52,2,0,0,70
+419,419,2023-08-23 02:18:57,4249.44,"Valdez, Moses and Guzman",0,6,Los Angeles,4,23,3,Drilling engineer,70767.8,14596.44,1,1,1,429
+4131,4131,2024-02-18 03:51:55,4381.18,"Sellers, Hoffman and Beck",1,11,New York,2,31,1,Training and development officer,111338.56,18394.54,2,1,1,135
+626,626,2024-10-12 22:30:42,3812.14,Smith-Mcguire,0,5,San Jose,2,21,3,Advertising account executive,84019.17,1166.57,2,0,0,184
+1245,1245,2023-10-07 08:00:44,289.17,Davis-Thompson,1,13,Los Angeles,1,59,3,Solicitor,52511.61,14046.95,1,1,1,230
+502,502,2024-06-20 14:13:34,139.7,Medina-Gonzalez,1,1,New York,3,37,1,Estate manager/land agent,117974.71,4922.88,3,1,1,441
+1184,1184,2023-12-03 20:23:09,4309.51,Russell PLC,1,10,San Antonio,3,65,1,Radio broadcast assistant,94595.08,8760.62,1,0,0,444
+3465,3465,2023-03-26 21:53:34,4867.36,Frazier-Miranda,0,7,Los Angeles,5,23,3,Press sub,38858.55,2609.43,2,0,0,358
+3922,3922,2023-02-15 09:49:54,873.38,Hatfield-Moody,1,4,Los Angeles,4,22,1,"Therapist, art",83831.49,18138.43,1,0,0,350
+1085,1085,2024-09-23 10:45:03,2082.87,Stephens Ltd,0,5,Los Angeles,5,61,2,"Librarian, public",134189.21,9230.54,1,1,1,397
+1433,1433,2024-02-07 15:20:07,3666.04,Cook-Lopez,1,1,Philadelphia,4,26,1,Materials engineer,54379.32,5415.65,3,0,0,41
+4206,4206,2023-04-20 22:05:28,3492.73,Nichols-Decker,0,6,San Antonio,2,66,2,"Therapist, sports",24367.54,13213.41,2,0,0,326
+2742,2742,2024-02-26 18:19:23,2960.5,Gomez-Fowler,1,14,San Diego,3,32,1,Barista,149879.37,10559.27,3,1,1,35
+3335,3335,2024-02-10 15:41:03,3135.3,Villegas and Sons,1,7,Philadelphia,4,28,1,Contractor,46813.04,1631.6,2,1,0,436
+1651,1651,2023-05-13 01:32:42,2890.55,Sanders PLC,1,8,New York,2,52,3,Research scientist (maths),50771.28,19989.14,1,1,0,218
+1371,1371,2024-06-04 04:16:36,1114.08,Horton-Boyd,1,10,New York,3,70,3,"Engineer, site",134078.8,9116.37,2,0,0,204
+1472,1472,2024-04-14 02:08:06,2483.54,Valenzuela-Campbell,0,1,Phoenix,1,25,1,"Research officer, government",106928.59,12061.71,3,1,0,415
+1129,1129,2024-08-20 04:44:46,1340.9,"Phillips, Williams and Gould",0,8,Dallas,2,41,3,Lobbyist,66819.91,2107.27,2,1,0,84
+5110,5110,2025-01-08 19:25:28,2605.29,Rocha-Love,1,3,Dallas,2,67,3,Marketing executive,83159.29,15493.72,1,0,1,197
+1076,1076,2024-10-04 19:51:38,4264.7,Watts LLC,0,4,Los Angeles,2,37,3,Video editor,98270.65,9839.94,2,1,1,266
+4166,4166,2023-05-06 04:20:00,3417.12,Wang Ltd,0,9,San Jose,3,22,2,Oceanographer,32768.85,7973.59,1,1,1,142
+3373,3373,2024-11-13 16:37:58,3269.57,Cook Ltd,0,3,San Antonio,5,24,3,Risk analyst,86434.44,16508.82,2,1,0,156
+4739,4739,2024-08-07 05:30:26,3248.81,Franklin Group,0,5,Chicago,3,36,1,Professor Emeritus,84980.18,1102.48,1,1,1,254
+5208,5208,2023-03-30 03:38:51,4654.66,"Morton, Stevens and Good",1,10,New York,1,42,1,Armed forces operational officer,27950.19,18640.33,2,1,1,3
+5130,5130,2024-06-13 03:29:22,712.08,Lambert LLC,0,3,Dallas,1,63,2,Telecommunications researcher,130773.02,7174.37,2,0,0,391
+3076,3076,2023-04-28 07:54:59,4335.14,"Gallegos, Lyons and Martinez",1,8,New York,4,35,1,"Psychologist, prison and probation services",115750.79,16145.09,1,1,0,427
+2670,2670,2023-10-06 12:08:32,3046.12,"Patton, Mayo and Ramirez",1,9,Houston,5,64,1,"Editor, magazine features",48131.88,6965.53,3,0,1,425
+298,298,2023-01-23 15:59:57,53.3,"Carey, Garcia and Cline",1,10,New York,4,27,1,Media planner,108079.11,14921.8,3,0,1,47
+3122,3122,2024-04-12 00:49:48,509.45,Weaver-Ramos,1,2,Los Angeles,3,35,1,Museum education officer,92659.87,1427.16,2,1,1,165
+2639,2639,2023-05-31 11:46:58,342.33,Fields-Nguyen,0,12,Phoenix,3,60,1,Aid worker,87325.52,12813.62,2,0,0,423
+30,30,2024-03-27 05:54:24,3020.61,Thomas-Brown,1,3,New York,2,32,3,Media planner,103187.88,9415.11,3,1,0,395
+3387,3387,2023-05-26 10:06:23,3030.14,Lopez-Hardin,1,6,Phoenix,1,34,1,Fashion designer,104706.34,13088.93,1,0,1,220
+5120,5120,2023-02-23 12:41:37,2208.37,Lopez and Sons,0,6,San Diego,2,41,3,Facilities manager,141967.48,5902.35,3,0,0,19
+4592,4592,2023-11-16 18:55:03,1988.47,Watson-Garcia,0,13,Dallas,4,56,1,Nutritional therapist,44297.29,15515.99,2,0,1,412
+1746,1746,2023-08-22 11:14:06,4364.72,"Stafford, Smith and Nichols",1,12,Dallas,2,25,2,Art gallery manager,93994.78,8696.32,3,0,1,430
+411,411,2023-04-23 11:26:20,4093.03,Bennett-Williams,1,1,New York,2,45,3,"Editor, commissioning",115719.17,794.95,1,0,1,176
+4611,4611,2024-08-17 05:06:01,1781.5,Cooper-Wilson,1,11,Dallas,4,61,3,Financial trader,72115.87,19552.95,2,1,0,323
+1021,1021,2024-06-01 11:39:46,1039.75,"Davis, Tate and Hill",0,2,Los Angeles,4,69,1,Accommodation manager,55258.72,7363.81,3,0,0,245
+1551,1551,2023-05-18 19:29:13,3969.51,Chavez PLC,1,4,Los Angeles,2,68,3,Public affairs consultant,122941.89,13835.82,3,0,0,257
+3104,3104,2023-07-23 18:07:06,339.72,"Wolf, Payne and Parker",0,10,Houston,5,38,1,Manufacturing engineer,59736.64,7022.73,3,0,1,90
+4191,4191,2023-07-09 21:54:25,2456.57,"Ellis, Mccormick and White",0,2,San Diego,3,42,3,Early years teacher,34253.49,9075.13,3,1,1,362
+4410,4410,2023-09-10 03:13:21,4218.51,Smith-Allen,0,13,San Diego,4,36,1,Automotive engineer,62561.27,12480.98,1,0,1,247
+2081,2081,2024-03-24 05:24:25,2897.82,"Garcia, Cook and Casey",1,3,Dallas,4,42,2,Mining engineer,100656.76,14037.66,3,0,1,433
+4092,4092,2023-10-31 11:05:59,3286.14,"Snow, Carlson and Booth",1,9,New York,1,31,3,Sub,21884.15,15827.81,1,0,1,201
+466,466,2024-10-26 23:04:09,696.18,"Ross, Mcguire and Guerra",0,3,Dallas,2,21,3,"Therapist, occupational",111943.53,13619.69,1,1,0,388
+2026,2026,2023-03-29 04:19:53,4574.13,"Green, Santiago and Keller",1,5,Los Angeles,1,58,1,Chartered certified accountant,94677.05,13787.75,1,0,1,10
+5085,5085,2024-11-06 19:50:21,129.55,"Leonard, Stone and Barnett",0,12,Phoenix,5,31,3,Associate Professor,133938.39,15536.55,3,1,0,45
+3166,3166,2024-11-01 03:38:18,1559.06,Lopez LLC,0,1,San Jose,3,24,2,Homeopath,106926.65,17156.0,2,1,0,405
+241,241,2024-12-01 09:33:21,2099.03,"Shepard, Lee and Willis",1,11,San Diego,1,50,2,Banker,37680.39,10105.42,1,1,1,17
+2795,2795,2023-05-11 06:11:00,826.05,Salazar-Downs,1,14,San Diego,5,34,2,Tourist information centre manager,55946.21,18205.51,2,1,1,43
+1159,1159,2023-08-21 03:35:48,3775.94,"Burgess, Hardy and Willis",1,11,Phoenix,2,49,1,Retail merchandiser,133479.36,3375.64,1,1,0,242
+927,927,2024-02-16 21:58:25,2206.91,Miller-Higgins,1,3,San Jose,5,47,2,Fast food restaurant manager,22014.04,4870.2,1,0,0,366
+4651,4651,2024-03-10 12:57:03,1107.88,Marquez-Foster,0,13,Philadelphia,3,62,3,Freight forwarder,91207.31,1483.42,3,1,1,82
+1075,1075,2024-11-23 21:08:56,3510.39,"Romero, Moreno and Martinez",0,11,Philadelphia,3,19,2,"Psychologist, sport and exercise",49784.53,5519.46,2,0,0,417
+5197,5197,2023-06-26 14:27:47,1922.16,White LLC,0,14,Dallas,4,52,2,Theatre stage manager,57291.2,7461.44,3,0,0,152
+539,539,2024-08-24 04:48:59,3740.89,"Olson, Harper and Fowler",0,12,Philadelphia,2,45,2,"Editor, film/video",90967.21,4263.36,1,0,0,459
+2005,2005,2023-03-10 12:20:10,309.48,"Knapp, Bush and Walker",1,1,New York,4,66,3,Glass blower/designer,145854.98,14249.03,1,1,1,207
+347,347,2024-06-14 15:17:20,4834.61,Sullivan-Harrison,0,11,Phoenix,2,19,1,Best boy,118482.92,17926.76,2,1,0,280
+1169,1169,2024-06-10 17:51:33,43.4,"King, Smith and Ball",1,14,Los Angeles,4,46,2,"Engineer, manufacturing systems",52814.64,11249.16,1,1,1,300
+531,531,2023-12-10 10:58:00,635.47,Cooper-Richmond,1,1,Philadelphia,2,31,1,Theatre stage manager,149576.97,8933.83,3,1,0,342
+1838,1838,2024-07-22 01:45:47,2841.97,"Norris, Burnett and Williams",1,8,Dallas,1,47,3,Chartered loss adjuster,94847.98,2789.39,1,1,1,317
+749,749,2023-04-03 08:02:40,2276.86,"King, Middleton and Brown",1,10,Los Angeles,3,23,1,"Conservator, museum/gallery",109932.95,12833.42,2,1,0,323
+4994,4994,2024-07-29 19:10:18,4931.46,Hooper-Marshall,1,6,Los Angeles,1,49,3,Physiological scientist,100402.04,13528.17,3,1,1,135
+4240,4240,2024-09-06 23:09:54,2500.49,Perez-Rodriguez,0,2,Los Angeles,4,59,2,Financial planner,85945.22,1376.48,3,1,1,237
+2697,2697,2024-10-25 14:08:37,2500.55,"Bishop, Cole and Johnson",0,7,San Jose,1,60,3,Systems developer,90688.69,14745.26,1,0,0,324
+743,743,2024-06-01 07:55:40,1652.37,Ramirez-Gray,0,7,Los Angeles,1,55,3,Health physicist,52912.44,503.67,1,1,1,403
+1943,1943,2024-09-12 16:32:50,3830.31,"Herrera, Lucas and Nguyen",1,2,Phoenix,3,57,2,Public relations account executive,96589.49,4682.24,3,1,0,54
+1719,1719,2024-09-24 01:38:31,3984.79,Flores Inc,1,4,New York,4,20,3,Press sub,77023.11,6981.27,2,0,1,89
+4214,4214,2023-12-15 06:37:26,1302.21,"Vasquez, Gonzalez and Day",1,5,Los Angeles,3,38,2,Animal technologist,128440.83,1627.31,2,0,1,481
+108,108,2024-05-23 20:35:54,2176.65,Palmer Group,0,6,Phoenix,3,42,2,Broadcast journalist,127680.6,17258.95,1,0,0,75
+4460,4460,2024-09-22 16:21:23,461.55,"Dunlap, Taylor and Miller",1,4,Los Angeles,4,56,2,Higher education careers adviser,30840.02,2552.67,1,0,0,171
+1570,1570,2024-04-17 21:11:25,373.38,Wilson Group,1,1,Philadelphia,5,50,2,Airline pilot,45987.39,18388.44,3,0,0,168
+316,316,2024-11-11 15:58:31,4421.25,"Merritt, Thomas and Lambert",0,14,New York,2,65,2,Field seismologist,106933.24,2210.91,2,0,1,460
+1316,1316,2024-05-14 08:32:27,692.14,Hickman and Sons,0,2,Dallas,3,39,2,Research scientist (maths),69205.29,6775.72,3,0,1,253
+3685,3685,2024-10-31 14:02:56,772.75,Sanford Ltd,1,5,Phoenix,2,40,1,Occupational psychologist,92268.66,15997.96,1,0,1,472
+291,291,2024-04-07 21:44:26,22.71,Holland-Brandt,0,3,New York,4,67,3,Radio producer,80416.2,17643.67,3,1,0,33
+1273,1273,2024-02-27 18:31:21,797.94,"Erickson, Kerr and Brown",1,10,San Antonio,4,48,2,Conference centre manager,67298.35,9350.48,3,1,1,262
+3468,3468,2024-12-08 04:45:55,569.12,Beltran Inc,1,4,San Antonio,3,46,2,Forest/woodland manager,40982.18,764.26,2,1,1,492
+1546,1546,2023-03-11 19:58:59,4457.2,Collins-Douglas,0,11,Philadelphia,3,44,1,Charity fundraiser,21285.82,5422.78,1,1,1,113
+777,777,2024-02-25 06:47:09,4961.32,Garcia Group,0,5,San Antonio,4,28,3,"Therapist, music",94294.82,4866.89,1,0,0,113
+4395,4395,2023-02-11 06:48:20,933.76,"Clarke, Harris and Wilson",0,12,San Antonio,3,20,1,Photographer,116642.4,1937.56,3,0,1,436
+158,158,2023-08-18 04:55:14,2943.6,Jackson-Rubio,0,8,New York,2,62,2,Museum/gallery exhibitions officer,145307.32,10846.85,2,0,0,463
+66,66,2023-04-25 09:24:34,3881.12,"Henderson, Meyer and White",1,2,Dallas,1,34,1,Politician's assistant,29888.66,18080.46,3,0,1,381
+3940,3940,2023-02-08 10:14:39,3219.17,"Clark, Scott and Mccarthy",1,3,San Jose,1,59,3,Clinical biochemist,42121.8,11349.32,2,1,0,293
+3746,3746,2024-08-12 02:38:11,524.11,"Grant, Trujillo and Ray",0,2,San Antonio,1,59,3,Water quality scientist,48674.87,2438.28,1,0,0,182
+1850,1850,2024-07-24 17:33:31,816.66,"Johnson, Jackson and Mills",0,11,Chicago,4,38,2,Contracting civil engineer,34043.49,1807.55,3,1,1,486
+3536,3536,2023-02-04 19:55:45,574.55,Kelly-Smith,1,14,Houston,2,56,1,"Teacher, primary school",143988.71,17095.72,2,1,0,440
+3263,3263,2023-04-22 16:20:17,2675.5,"Guerra, Clarke and Butler",1,12,New York,2,66,2,Secretary/administrator,69392.53,16971.81,3,0,0,204
+4590,4590,2024-07-10 21:03:46,4808.45,Benton and Sons,1,8,Los Angeles,3,30,3,Community education officer,108821.34,9532.27,1,1,1,354
+811,811,2023-05-13 15:14:22,2279.45,Barrera-Kelley,0,14,San Antonio,4,63,2,Veterinary surgeon,87437.84,19650.34,2,0,0,16
+4033,4033,2024-04-12 04:42:07,593.55,"Flores, Martin and Khan",0,1,San Jose,5,20,2,Retail banker,56914.44,175.24,1,1,0,347
+3717,3717,2023-08-22 13:08:58,3070.44,Austin Group,1,4,Phoenix,1,59,3,Press photographer,129656.34,4300.02,2,1,1,61
+3177,3177,2024-03-01 23:36:44,4590.57,Walsh LLC,1,8,San Antonio,4,67,2,"Horticulturist, amenity",74397.01,8495.62,2,0,1,237
+1176,1176,2024-10-18 15:10:00,3736.34,Reynolds-Edwards,1,3,Phoenix,3,36,2,"Research officer, political party",115954.7,9169.09,3,0,0,273
+3096,3096,2024-08-22 03:50:20,4941.46,Valenzuela-James,1,4,San Antonio,2,31,3,Chartered management accountant,33785.6,3108.06,3,0,0,159
+4502,4502,2024-10-17 10:56:13,98.51,"Bradford, Marshall and Lopez",0,7,San Antonio,1,55,2,"Engineer, broadcasting (operations)",39747.33,17786.69,2,1,0,340
+4289,4289,2024-12-03 23:43:36,1460.32,Ramsey Group,1,3,San Diego,5,46,1,Quality manager,84360.44,6816.44,3,1,0,73
+1187,1187,2024-06-16 17:35:03,4606.21,Ray Group,1,3,Philadelphia,1,42,3,"Geneticist, molecular",119198.11,10993.99,2,1,0,103
+3635,3635,2023-09-10 02:24:12,1479.23,Bright Ltd,0,8,San Diego,2,53,1,Cartographer,111086.82,9060.9,1,1,0,44
+1631,1631,2024-12-12 08:39:17,1566.35,Potts-Lee,0,12,Houston,1,41,2,"Surveyor, insurance",110105.37,12277.06,1,1,1,227
+1644,1644,2024-12-27 22:24:13,1454.61,Williams LLC,0,3,Chicago,4,68,2,Furniture designer,46594.56,3562.94,3,1,1,451
+152,152,2023-07-24 00:47:55,3251.14,"Church, Mccoy and Mullins",1,7,Chicago,2,32,2,Herpetologist,95405.28,1709.19,2,0,1,453
+4861,4861,2023-08-24 02:02:45,2628.53,Smith-Rodriguez,1,8,San Jose,2,42,1,"Biochemist, clinical",30926.85,5475.0,2,0,1,219
+3835,3835,2023-03-05 10:39:44,4501.09,"Sullivan, Nelson and Powell",1,6,San Jose,1,25,2,Hydrogeologist,20807.47,9584.16,2,1,0,239
+1618,1618,2024-12-24 01:36:33,3137.68,Roberts LLC,1,14,Philadelphia,3,54,2,"Embryologist, clinical",57986.81,819.12,1,0,0,198
+4972,4972,2023-08-25 08:52:35,470.17,Ross-May,1,7,Phoenix,1,50,1,Youth worker,20214.2,11898.27,2,0,1,89
+1236,1236,2023-12-02 19:13:12,759.03,"Garcia, Brown and Rivera",1,11,Houston,1,26,1,"Designer, furniture",96053.39,9282.69,1,1,0,180
+5274,5274,2024-09-10 19:38:17,3351.98,Holland-Mercado,0,3,San Jose,5,29,1,Surgeon,38623.3,15880.28,3,0,1,21
+3236,3236,2024-10-26 13:16:37,4941.86,"Sanders, Adams and Farrell",0,5,Chicago,3,47,3,Historic buildings inspector/conservation officer,57493.6,5216.7,2,1,0,112
+2307,2307,2023-05-27 19:12:22,4953.55,"Rodriguez, Hanna and Morris",1,10,San Jose,4,62,2,IT trainer,36727.15,14302.25,3,0,0,314
+5258,5258,2024-04-13 17:39:14,4329.07,Torres LLC,1,14,Chicago,5,29,3,Regulatory affairs officer,126936.08,6341.78,1,1,0,220
+1439,1439,2024-12-18 13:03:51,2732.34,"Adams, Franklin and Mcconnell",0,5,San Diego,2,39,3,Brewing technologist,126361.03,12525.81,3,0,0,329
+2306,2306,2023-02-21 08:40:49,374.46,"Graham, Bolton and Jennings",0,7,Houston,5,48,2,Forest/woodland manager,23389.02,3975.51,1,0,0,67
+1335,1335,2023-11-10 14:24:52,3383.43,"Brown, Walsh and Webb",0,1,Houston,3,60,3,"Therapist, drama",133685.61,687.28,1,0,1,131
+4384,4384,2024-08-16 13:35:07,4268.14,Parker Ltd,1,8,New York,5,59,2,Warden/ranger,98983.61,3662.49,2,1,1,476
+1718,1718,2023-05-16 16:45:10,2920.59,Brown-Reyes,1,6,San Jose,5,56,3,Civil Service fast streamer,39830.64,12455.36,1,1,1,264
+3636,3636,2024-08-10 18:51:13,3769.2,Ward-Barry,1,1,Dallas,4,66,3,Gaffer,82997.25,3262.25,3,1,1,411
+1724,1724,2023-08-23 09:39:39,4835.52,"Grimes, Johnson and Sanchez",1,12,Chicago,3,24,3,Human resources officer,141390.33,2751.68,2,0,0,212
+5107,5107,2023-06-06 14:16:25,439.94,Reed-Mckenzie,1,1,San Diego,2,58,1,Forensic psychologist,120547.34,15805.35,2,0,0,149
+590,590,2024-12-08 14:30:23,148.36,Ayala-Fox,1,5,Houston,4,38,2,Community arts worker,122102.57,8613.72,1,1,0,370
+4421,4421,2023-06-13 01:22:38,3841.89,"Robertson, Scott and Jones",1,11,New York,5,41,2,Paramedic,144922.62,15430.16,1,1,0,448
+3907,3907,2023-04-04 15:13:37,218.83,Bell Ltd,1,1,Dallas,2,45,2,"Scientist, research (medical)",76293.07,1802.48,3,1,1,208
+3707,3707,2023-03-08 00:00:13,1096.13,"Rivers, Roberts and Martin",0,12,Chicago,4,48,3,Industrial/product designer,101225.85,19527.84,3,0,1,22
+4026,4026,2024-11-23 23:10:37,1419.92,Burke-Williams,0,7,Philadelphia,1,31,3,"Administrator, Civil Service",102396.68,16640.92,2,1,1,498
+402,402,2024-10-28 01:06:57,1072.44,"Montoya, Young and Patterson",0,8,Los Angeles,1,54,2,Contracting civil engineer,104879.37,16656.46,3,1,0,76
+252,252,2024-09-07 04:32:14,3760.56,Gray-Smith,0,7,Chicago,2,31,3,Emergency planning/management officer,136377.24,1789.48,2,1,0,274
+3665,3665,2023-07-24 10:07:08,3776.76,Reyes-Moore,0,13,Chicago,1,49,1,Community education officer,138729.59,14609.99,1,0,1,492
+4462,4462,2023-09-26 21:12:22,4654.59,"Johnson, Rogers and Maynard",0,5,San Jose,3,54,3,Television/film/video producer,100805.81,7637.82,3,0,1,357
+3810,3810,2023-08-04 09:30:07,2066.21,Snow-Ford,0,8,New York,3,28,2,Press photographer,52177.67,19584.75,2,0,1,231
+4097,4097,2023-02-13 07:50:51,2581.49,Bautista-Martinez,0,1,Chicago,2,63,3,Administrator,118373.28,1584.94,3,1,0,472
+228,228,2024-02-04 15:32:12,4264.34,Beasley-Burnett,0,13,San Jose,4,68,2,Toxicologist,92537.4,2603.45,1,0,1,458
+3902,3902,2024-06-29 18:58:30,1797.18,Hunt-Evans,0,1,Houston,3,63,3,Clinical cytogeneticist,142994.35,18512.26,2,1,1,52
+4786,4786,2025-01-01 12:42:51,1037.75,Hernandez-Young,0,10,Phoenix,3,33,3,"Geologist, wellsite",133932.98,12129.63,1,0,0,483
+320,320,2023-09-24 06:06:29,4649.76,Ware Inc,0,9,Phoenix,4,58,2,"Presenter, broadcasting",38911.05,14138.92,2,1,0,382
+382,382,2024-06-02 07:39:50,1505.11,Schwartz-White,1,2,Houston,2,32,1,"Administrator, Civil Service",39851.51,2577.79,3,0,0,187
+4619,4619,2024-01-09 07:08:06,4589.82,Smith-Crosby,1,12,Houston,5,37,2,Brewing technologist,37640.92,3165.09,2,0,1,192
+2400,2400,2024-11-26 06:01:57,3088.73,Lawson and Sons,0,4,San Antonio,4,65,3,"Engineer, production",51038.55,4089.58,3,0,1,430
+3009,3009,2024-08-13 02:46:39,4758.55,Stevens Group,1,2,San Jose,2,56,3,Tree surgeon,46641.0,16143.08,1,1,1,492
+3261,3261,2024-08-03 13:53:49,3634.12,Martinez-Ellis,0,4,Dallas,3,67,3,"Copywriter, advertising",121665.77,18934.93,3,1,0,11
+5242,5242,2024-04-07 09:51:50,2176.46,Howard-Wilson,0,12,Phoenix,2,43,1,English as a foreign language teacher,135131.28,11765.95,2,0,1,41
+1823,1823,2023-04-22 14:54:29,3616.97,"Fox, Bradley and Cook",1,6,San Antonio,5,49,2,Publishing copy,92690.2,4014.37,1,0,1,349
+3821,3821,2023-07-02 01:04:42,4662.19,"Watkins, Lucas and Collins",1,1,Dallas,4,35,2,Brewing technologist,92776.51,7751.33,1,1,1,337
+2169,2169,2024-03-08 14:00:03,376.37,"Roberts, Gonzalez and Cross",1,14,Chicago,1,56,2,Mudlogger,55443.64,5983.98,2,1,0,496
+3151,3151,2024-12-18 08:50:36,4871.23,Day Ltd,1,5,Chicago,5,21,1,Drilling engineer,24066.87,5157.91,1,0,0,401
+293,293,2024-08-08 23:26:13,3187.38,Jones Inc,1,3,Philadelphia,3,43,2,Architectural technologist,97017.43,17906.38,2,0,1,224
+4481,4481,2023-07-11 19:48:32,2429.08,Thompson Group,1,8,Phoenix,1,22,2,"Teacher, primary school",128235.25,1306.2,1,0,1,334
+4667,4667,2024-07-06 10:42:49,2511.61,"Wood, Gonzalez and Kelley",1,1,San Antonio,3,61,3,Town planner,25243.88,7519.37,2,0,1,333
+3659,3659,2023-11-13 12:18:05,3905.72,Rivera LLC,1,5,San Antonio,5,38,3,Data processing manager,25116.82,19034.09,2,1,1,443
+933,933,2024-05-05 11:23:09,882.32,Lucas-Cook,0,14,San Jose,4,41,3,Health promotion specialist,73091.99,19460.92,2,0,1,148
+1449,1449,2024-12-07 18:43:51,2291.11,"Jones, Wilson and Velazquez",1,1,Phoenix,3,46,1,Accommodation manager,34948.01,18776.32,2,0,1,220
+2122,2122,2023-11-21 11:18:15,2760.46,Lee and Sons,1,8,Philadelphia,1,69,2,Associate Professor,72221.8,10572.34,2,0,0,252
+3553,3553,2024-05-27 03:02:32,4651.43,Gray-Hernandez,1,10,San Antonio,3,49,3,"Nurse, learning disability",45290.9,19508.2,3,1,0,240
+2459,2459,2024-05-07 19:35:50,4151.2,Jones-Murillo,1,9,Los Angeles,4,58,3,Armed forces technical officer,35888.67,10761.03,2,1,1,108
+1730,1730,2024-06-29 05:04:52,856.71,Thornton LLC,1,8,San Antonio,5,59,2,Product designer,36404.83,17712.94,1,0,0,282
+4229,4229,2023-10-06 02:20:22,1146.69,Johnson LLC,1,2,Philadelphia,2,42,3,Records manager,20969.22,18538.12,2,1,0,441
+3803,3803,2024-09-12 06:26:28,2985.29,Stone Group,0,2,Houston,5,52,3,Tourist information centre manager,124164.86,15371.73,1,0,0,177
+808,808,2023-10-18 05:51:25,1728.89,Jones-Larsen,1,9,San Jose,3,24,3,Garment/textile technologist,148599.7,10588.27,1,1,1,328
+4464,4464,2024-05-10 23:40:50,3127.54,"Roberson, Johnson and Alexander",1,7,Phoenix,1,65,3,"Engineer, structural",124000.27,14135.11,2,0,0,407
+4104,4104,2024-03-06 01:52:53,4984.1,Franklin Ltd,1,10,New York,4,44,3,"Psychologist, sport and exercise",58678.35,12165.86,3,1,0,199
+5144,5144,2023-11-28 15:22:08,899.02,Austin-Barajas,1,10,New York,5,50,1,Furniture conservator/restorer,96024.1,15363.68,1,1,1,379
+2571,2571,2024-09-04 07:13:21,4086.46,"Clayton, Martinez and Parker",0,12,Los Angeles,2,34,2,Theme park manager,109325.1,17452.16,3,1,1,10
+1534,1534,2023-09-10 02:36:19,617.57,"Hughes, Patterson and Hernandez",0,12,San Antonio,1,38,1,Horticultural consultant,119940.11,16606.26,1,1,1,448
+857,857,2024-12-23 05:29:20,3735.1,Oconnor PLC,0,3,Los Angeles,4,61,2,Further education lecturer,20089.4,9334.69,2,0,0,479
+2560,2560,2024-10-03 01:59:44,3498.71,Orozco-Obrien,0,14,San Diego,1,34,1,Broadcast journalist,31589.83,14901.63,3,1,0,255
+3825,3825,2024-06-30 11:42:52,1456.81,Fisher-Garner,1,2,Philadelphia,3,41,2,Research scientist (life sciences),137419.12,8163.03,2,1,0,470
+3205,3205,2024-06-22 03:24:02,105.16,Medina Group,1,10,Houston,4,48,1,Animator,120448.12,17565.24,2,0,1,36
+1489,1489,2024-06-30 22:42:25,1760.98,Davis-Lopez,0,8,San Jose,2,60,1,Energy engineer,97962.85,14583.78,2,0,1,226
+2134,2134,2023-01-21 09:37:01,748.74,"Green, Baxter and Barajas",0,4,Chicago,4,23,3,Maintenance engineer,107678.78,2545.79,3,1,1,341
+4009,4009,2024-11-11 09:06:19,2612.61,Jackson-Key,0,14,Philadelphia,2,51,1,Medical secretary,106358.29,12299.68,1,0,1,247
+2942,2942,2024-04-08 05:59:58,1981.0,"Turner, Morales and Moore",1,8,Houston,2,61,3,Illustrator,117386.55,3447.94,2,0,0,141
+2087,2087,2024-08-08 18:06:14,2499.01,Riddle-Keith,1,9,New York,2,42,2,Health service manager,126812.04,9511.13,2,0,0,97
+1095,1095,2024-07-03 17:54:57,487.34,Hall-Franco,0,1,Philadelphia,1,43,3,Web designer,48753.41,15617.93,1,1,1,102
+1771,1771,2024-02-15 06:08:14,1040.35,"Thompson, Hendricks and Frye",1,11,Houston,2,52,3,Chief Operating Officer,120855.07,1213.96,3,0,0,152
+2108,2108,2024-10-31 02:47:06,3822.87,Jones Ltd,1,2,Philadelphia,1,37,1,Fast food restaurant manager,149784.53,4533.66,3,0,0,428
+5140,5140,2024-11-08 12:28:17,3379.1,"Golden, Scott and Glenn",0,2,Chicago,2,41,1,Software engineer,47173.32,12900.76,3,0,1,122
+1048,1048,2024-02-04 01:50:56,2521.67,Ross PLC,1,13,San Diego,3,52,1,"Surveyor, planning and development",125783.98,18941.56,3,1,1,452
+4916,4916,2023-02-19 00:55:26,1906.13,Edwards Ltd,1,7,Chicago,1,30,3,Financial controller,26333.17,3356.45,2,0,0,120
+2835,2835,2024-11-30 17:15:13,1297.81,Murphy-Brown,1,6,New York,2,34,3,Soil scientist,30279.52,17479.76,1,1,0,275
+107,107,2024-11-23 12:04:16,562.2,Garcia LLC,0,5,Philadelphia,5,29,3,"Doctor, general practice",120216.28,16527.36,3,0,0,430
+1972,1972,2023-11-13 15:25:40,4687.36,"Andrade, Beasley and Weaver",0,13,Los Angeles,5,42,2,Acupuncturist,139589.28,16838.63,3,0,1,165
+2340,2340,2023-01-31 03:17:55,2945.01,Duffy Ltd,1,11,San Jose,5,28,3,"Administrator, charities/voluntary organisations",80442.09,16926.32,1,1,0,71
+3162,3162,2024-10-30 22:03:09,4336.61,Harris-Salazar,0,2,New York,4,37,3,Health physicist,121697.85,2355.77,2,1,0,172
+625,625,2023-04-01 22:00:08,2681.64,"Gonzalez, Byrd and Fox",1,4,San Antonio,4,32,1,Broadcast presenter,123343.94,6488.36,2,0,1,77
+473,473,2023-06-05 03:27:18,2081.79,Lambert Group,1,6,New York,2,62,3,"Investment banker, operational",52100.23,14585.47,1,1,1,268
+3882,3882,2024-01-29 04:54:50,3861.86,"Mcdaniel, Blackburn and Rose",0,2,San Antonio,2,22,2,Ophthalmologist,29239.25,7557.88,2,1,1,203
+1091,1091,2024-10-27 21:17:03,4615.31,"Walker, Fisher and Shepherd",1,2,Houston,2,56,1,"Education officer, environmental",81307.82,11541.79,1,1,1,107
+535,535,2024-07-17 08:32:03,3498.83,"Larson, Harris and Horton",1,7,Dallas,5,41,2,"Therapist, sports",24185.17,12522.49,2,0,1,426
+1256,1256,2024-06-24 15:31:56,2251.42,Hunter and Sons,1,9,Chicago,2,21,3,Architect,105992.47,3981.29,2,1,0,96
+3820,3820,2023-06-21 11:05:09,4257.68,Anderson PLC,1,13,Los Angeles,2,62,1,Musician,45606.78,13244.94,2,0,1,259
+4688,4688,2025-01-20 12:13:34,125.91,"Monroe, Dougherty and Taylor",0,12,Chicago,1,55,1,"Conservation officer, nature",28217.42,5695.7,3,0,0,82
+3786,3786,2023-04-02 18:42:41,2669.67,Rodriguez Group,0,13,New York,5,68,3,Acupuncturist,138327.98,10151.02,1,1,0,409
+4587,4587,2024-04-07 04:32:00,3829.71,Willis-Sullivan,1,2,New York,5,70,2,"Chemist, analytical",54488.82,1704.35,2,1,0,46
+3505,3505,2024-10-16 20:06:58,2019.37,Marshall-Phillips,0,5,New York,4,52,2,Clinical research associate,37528.14,10914.78,1,0,0,136
+1145,1145,2023-11-20 08:32:45,1853.42,"Quinn, Mendoza and Vaughn",1,8,San Antonio,3,59,3,Medical technical officer,149802.57,16203.42,2,1,1,12
+2078,2078,2024-09-28 07:23:00,733.88,"Watkins, Price and Carpenter",1,6,San Diego,1,23,3,Fisheries officer,81500.6,12189.81,2,0,0,410
+4195,4195,2024-05-18 05:25:20,1114.35,Stewart Group,1,14,New York,3,22,1,Information systems manager,110586.28,4741.02,3,1,1,179
+5024,5024,2023-11-21 13:56:01,3952.03,Case-Davis,1,2,San Jose,4,42,3,"Psychologist, forensic",146787.18,3039.13,2,0,1,172
+1023,1023,2024-05-08 20:45:42,4349.13,"Charles, Swanson and Whitehead",0,12,Houston,4,18,1,Land/geomatics surveyor,28986.58,2820.97,1,1,1,172
+4093,4093,2023-05-29 18:54:14,4020.53,Roberts-James,0,6,San Antonio,2,69,3,Manufacturing engineer,26975.05,13707.31,2,1,0,179
+4653,4653,2024-06-30 05:06:19,3659.23,"Flores, Nguyen and Mcbride",0,13,New York,4,49,2,Firefighter,83620.48,8662.05,1,1,0,439
+5064,5064,2024-11-02 18:55:14,4212.82,"Tyler, Morrison and Vasquez",1,4,San Antonio,5,66,3,Chief Financial Officer,69798.69,3356.65,3,0,1,415
+801,801,2023-03-07 05:12:34,1417.78,Pollard Group,1,8,San Diego,2,19,1,Public librarian,32444.41,7629.41,1,1,1,478
+487,487,2023-05-24 23:21:14,2098.01,"Morse, George and Davis",0,9,Chicago,4,68,1,Data scientist,142818.73,5874.91,3,0,1,446
+599,599,2024-09-04 16:01:44,55.7,"Mueller, Johnson and Lee",0,4,Houston,4,26,3,Interpreter,131299.58,19414.05,2,1,1,461
+3143,3143,2024-09-10 12:39:37,4087.84,"Nelson, Rodriguez and Baird",0,3,Dallas,1,22,3,Clinical cytogeneticist,124324.17,8105.52,1,0,1,468
+180,180,2024-02-13 23:13:39,2337.79,"Brady, Alvarez and Schultz",1,10,Houston,2,24,2,Armed forces technical officer,66858.58,18791.21,3,0,1,457
+4251,4251,2023-08-14 19:01:24,304.88,"Ortiz, Coleman and Mccarthy",1,8,Houston,3,48,1,"Pharmacist, community",25667.73,11486.27,1,1,1,161
+3784,3784,2023-04-03 01:13:17,3305.31,Jordan-Whitney,1,7,Philadelphia,3,57,1,Dance movement psychotherapist,138305.33,7372.93,2,1,1,273
+2715,2715,2024-09-17 22:39:34,4570.17,Lopez-Meadows,1,1,San Antonio,2,62,1,"Teacher, early years/pre",123466.58,7129.11,3,1,0,403
+656,656,2023-01-24 15:29:01,2006.53,Hicks LLC,1,1,Houston,5,26,2,Race relations officer,120316.97,14494.45,1,1,1,427
+4754,4754,2023-06-14 10:06:10,1671.18,"Sanchez, Thomas and Adams",0,13,San Antonio,5,32,1,Environmental manager,141158.19,13743.35,2,0,1,61
+4024,4024,2024-09-13 04:56:10,1166.4,Ramsey PLC,1,6,New York,3,36,3,"Presenter, broadcasting",75193.87,9658.47,1,1,1,361
+3065,3065,2023-06-02 16:22:46,3339.0,"Rodriguez, Perez and Davis",1,13,Los Angeles,1,36,3,Cytogeneticist,25423.57,8402.2,3,1,0,54
+3602,3602,2024-11-01 22:36:46,1008.44,Rivera Ltd,0,12,Dallas,2,51,3,"Administrator, sports",37082.64,10815.2,1,1,0,298
+1871,1871,2024-01-29 13:55:23,3770.01,Perez-Berry,0,5,Los Angeles,1,70,1,Aeronautical engineer,149256.78,13213.26,2,1,0,118
+417,417,2023-07-27 04:45:55,1227.99,"Brown, Smith and Donaldson",0,11,San Diego,1,34,1,Senior tax professional/tax inspector,146486.57,14210.97,3,0,1,82
+1116,1116,2024-11-24 15:28:59,4227.64,"Swanson, Taylor and Carroll",1,11,San Jose,2,27,1,"Investment banker, corporate",73993.95,730.77,2,1,0,81
+3308,3308,2023-08-31 05:06:22,3579.76,Jones-Webster,0,2,New York,3,40,3,Database administrator,122973.81,14977.92,2,0,1,418
+554,554,2024-05-09 23:43:22,3863.54,Smith LLC,1,5,Phoenix,3,42,3,Optometrist,116418.08,5707.9,1,0,1,135
+1984,1984,2023-04-13 09:09:03,3517.91,"Grant, Crawford and Morris",0,1,Philadelphia,4,27,1,Retail banker,107851.34,13436.57,2,0,0,414
+1361,1361,2024-10-09 23:26:58,517.44,Wilson-Lynch,0,2,San Diego,2,31,3,"Nurse, learning disability",42054.9,10061.52,2,1,1,308
+3003,3003,2023-11-10 13:53:19,3437.37,"Werner, Mills and Castro",0,4,San Antonio,4,27,1,Radio broadcast assistant,36686.69,15341.1,1,0,1,201
+2128,2128,2023-11-16 14:41:02,4066.72,"Stanley, Collins and Lee",0,5,Philadelphia,2,27,1,"Restaurant manager, fast food",52571.07,773.19,1,1,0,443
+4853,4853,2023-11-03 10:23:26,2027.31,Jones LLC,0,1,Chicago,4,69,3,"Copywriter, advertising",67199.07,4085.7,2,1,1,174
+3781,3781,2024-07-22 00:01:59,3827.54,Greene Ltd,1,10,San Diego,1,35,1,Financial controller,110711.85,5921.23,3,1,0,260
+1624,1624,2023-05-04 16:50:28,1490.68,Hutchinson-Buck,1,12,Houston,1,34,1,Community education officer,110072.82,12817.42,3,0,0,374
+2654,2654,2024-11-21 14:06:26,2558.97,Gilbert-Kelly,1,12,San Jose,3,64,3,Radiation protection practitioner,62795.14,8543.61,2,1,1,263
+4272,4272,2024-08-19 00:59:54,2440.03,"Jones, Powell and Baxter",1,8,New York,2,50,1,Corporate investment banker,74750.46,16869.32,3,0,1,294
+1780,1780,2025-01-11 01:19:14,1901.57,Wilson LLC,1,5,New York,3,55,1,Meteorologist,110146.0,1185.95,2,0,1,292
+2168,2168,2024-04-28 21:00:29,237.58,Golden-Peterson,0,12,Dallas,4,42,2,Science writer,132455.07,15737.54,1,0,0,457
+1346,1346,2023-09-23 11:22:56,1842.37,"Johnson, Patel and Lee",0,1,San Antonio,2,63,2,IT trainer,146418.1,8178.3,2,1,1,122
+1210,1210,2024-05-11 01:53:24,2554.86,Flores and Sons,1,6,Dallas,1,36,2,Personal assistant,91204.35,11280.14,2,1,1,370
+4635,4635,2023-09-19 03:42:48,1742.91,"Welch, Adkins and Jones",1,4,San Antonio,1,35,3,Bookseller,63941.13,1063.9,1,0,1,483
+3101,3101,2023-09-08 23:19:36,1293.14,Kennedy-Roberts,0,12,San Jose,4,21,2,Logistics and distribution manager,38227.19,16735.07,1,1,1,361
+3291,3291,2024-08-14 14:10:09,2919.96,"Mendoza, Jones and Lee",0,11,Los Angeles,2,46,3,Diagnostic radiographer,148223.27,9608.53,2,0,0,83
+5137,5137,2023-12-08 20:26:07,2221.02,"Nichols, Smith and Hall",0,12,San Diego,5,31,1,"Education officer, environmental",130175.69,5755.3,3,0,1,120
+3075,3075,2024-06-24 01:38:14,2679.89,"Parrish, Wilkins and Scott",1,3,Dallas,4,34,1,Aid worker,30984.26,14120.08,2,0,0,143
+5305,5305,2024-02-06 22:08:00,3525.89,Johnson Inc,0,3,San Jose,3,69,1,Careers adviser,139369.47,17959.75,3,1,0,491
+427,427,2023-03-19 09:59:00,3282.01,"Reed, Rosales and Garcia",1,7,Phoenix,3,55,1,"Conservation officer, historic buildings",78762.28,5598.26,3,1,0,406
+3890,3890,2024-10-16 08:56:07,4240.67,Jordan-Hunt,1,8,San Jose,5,35,3,Barrister's clerk,61034.59,9750.24,2,1,0,380
+3671,3671,2024-06-24 10:47:19,891.24,Page PLC,1,3,New York,1,29,1,Neurosurgeon,70188.59,19159.19,1,1,0,397
+2178,2178,2024-12-11 11:56:42,3762.51,"Sanchez, Johnson and Flynn",1,9,San Antonio,5,64,2,Chief Strategy Officer,95618.62,4052.79,2,1,0,89
+1243,1243,2024-04-06 11:01:12,1555.49,Ramos-Johnson,1,12,Dallas,5,70,1,Community arts worker,121053.86,1431.84,1,1,0,28
+4355,4355,2023-12-13 03:12:36,2348.64,Holland Inc,0,4,San Diego,2,48,1,"Engineer, biomedical",24281.85,1648.4,2,1,1,410
+3476,3476,2025-01-20 02:54:13,2885.36,Gillespie-Perez,0,4,San Jose,3,48,2,Clinical biochemist,126041.17,15162.18,3,0,0,459
+1938,1938,2024-10-11 21:33:30,349.75,Dean Inc,0,8,San Jose,5,60,2,Consulting civil engineer,21444.2,18340.6,3,0,0,331
+273,273,2023-10-28 19:20:59,3318.63,"Young, Rich and Ross",1,12,New York,5,53,1,"Pilot, airline",77950.21,11649.98,1,1,0,169
+3248,3248,2024-01-22 12:15:23,3002.17,"Bryant, Turner and Heath",0,3,Los Angeles,2,52,1,Geochemist,81701.84,2012.96,1,0,0,24
+4752,4752,2024-06-26 05:09:01,1240.72,"Boyd, Cooke and Jones",0,5,Los Angeles,1,22,3,Music tutor,74881.53,9261.85,1,0,0,254
+578,578,2023-08-21 18:41:59,2420.07,"Rodriguez, Taylor and Smith",0,12,Los Angeles,3,45,1,Gaffer,68464.89,16345.8,3,0,1,157
+3036,3036,2023-11-12 14:00:05,4200.07,Sharp PLC,0,13,New York,4,24,2,Solicitor,80352.87,7644.89,3,0,0,372
+1323,1323,2024-11-16 08:00:52,193.55,"Mullins, Williams and Thomas",0,7,Houston,1,62,2,Adult guidance worker,110591.94,991.58,2,0,0,27
+4657,4657,2023-08-12 08:40:19,2526.12,Lewis-Martin,0,12,San Diego,2,39,1,Social researcher,76701.31,4230.49,1,1,0,472
+4645,4645,2024-05-18 08:49:29,1915.52,Lewis-Barker,0,3,Chicago,1,51,2,Contractor,64553.28,4183.15,2,1,0,496
+722,722,2024-07-31 14:49:42,4809.75,"Williams, Bryant and Casey",1,8,San Diego,1,28,3,Medical illustrator,22621.3,15884.8,2,1,0,58
+4087,4087,2024-05-14 03:28:50,4728.85,Noble-Ruiz,0,8,Phoenix,1,46,1,Training and development officer,37091.95,14728.72,3,0,0,40
+3490,3490,2023-12-17 10:07:12,2793.93,Martinez Ltd,1,9,Chicago,2,36,2,Orthoptist,65527.95,19002.25,3,1,0,78
+627,627,2024-06-23 11:40:34,929.82,Miller PLC,0,10,Phoenix,1,19,1,Animal technologist,82793.53,1634.89,1,0,0,486
+1891,1891,2024-10-01 19:41:27,672.18,"Jordan, Krueger and Marshall",1,2,Chicago,5,47,3,"Journalist, magazine",44225.23,13085.44,3,1,0,26
+2406,2406,2023-02-25 04:31:03,674.07,"Moreno, Lewis and Strong",1,1,San Diego,4,63,1,Rural practice surveyor,91508.59,9596.65,2,0,1,457
+2878,2878,2024-12-18 19:17:45,4563.82,Lamb-Jensen,0,12,Dallas,4,33,1,Environmental consultant,66669.43,4969.81,3,1,1,76
+1262,1262,2024-02-23 08:45:47,314.06,Alvarez Ltd,1,2,New York,2,25,1,"Civil engineer, consulting",70323.58,498.41,3,1,1,69
+4174,4174,2024-02-13 22:13:46,1252.23,Velasquez-Carter,0,11,Chicago,1,46,2,Naval architect,116311.13,17656.96,2,1,0,480
+3117,3117,2025-01-15 21:16:44,2941.73,Norris-Flores,1,2,Philadelphia,4,56,1,Radio broadcast assistant,27090.55,5060.56,2,1,1,217
+2219,2219,2024-09-24 03:36:39,3699.58,Hill-Walker,1,6,Los Angeles,4,34,1,Sub,56635.09,11653.95,3,1,1,451
+1393,1393,2023-06-12 03:20:52,400.73,Miller-Heath,1,9,Philadelphia,4,40,3,"Exhibitions officer, museum/gallery",55970.52,7532.28,3,0,0,104
+1617,1617,2024-05-08 02:27:22,2492.7,"James, Miller and Vaughn",0,12,Los Angeles,1,35,3,Rural practice surveyor,20569.29,17701.79,1,1,0,50
+1935,1935,2023-08-12 08:11:32,323.48,Williams and Sons,1,6,San Jose,2,48,1,"Restaurant manager, fast food",101458.68,5531.69,1,1,0,184
+4444,4444,2023-06-02 16:15:50,1092.85,Boyer-May,0,13,Phoenix,1,21,3,"Engineer, agricultural",116046.99,9868.69,3,0,1,436
+1833,1833,2024-01-17 17:04:00,4683.36,Crane and Sons,0,5,San Jose,2,50,1,Civil Service fast streamer,108614.44,1809.3,2,1,1,153
+4756,4756,2023-06-04 22:35:12,789.24,Torres-Roberts,0,12,Philadelphia,5,30,1,Clinical research associate,143191.88,13038.41,1,1,0,262
+3401,3401,2024-12-17 06:19:50,1480.28,"Davis, Key and Robinson",0,12,Dallas,3,31,3,Museum/gallery curator,25658.05,8841.81,3,1,0,495
+2479,2479,2024-11-08 13:39:52,301.49,Smith-Patel,1,7,Phoenix,1,59,3,"Engineer, manufacturing",82706.22,2703.69,3,0,1,256
+255,255,2024-05-31 02:38:09,4992.28,Bryan-Lopez,1,12,Philadelphia,2,42,2,Education administrator,84648.02,16798.99,1,0,0,389
+1540,1540,2024-03-21 22:43:23,3411.24,Hall-Wright,0,4,Philadelphia,1,67,3,Banker,20941.05,6999.66,2,1,1,104
+287,287,2024-04-13 15:14:25,4231.29,"Garner, Hartman and Lawrence",1,13,Phoenix,3,55,2,Intelligence analyst,103937.06,8794.89,3,0,0,97
+970,970,2023-06-20 17:51:10,4576.7,"Lee, Gregory and Shelton",1,9,Chicago,2,35,2,"Scientist, audiological",92022.46,2184.98,1,0,0,116
+1878,1878,2024-06-07 14:01:48,315.31,"Richards, Snyder and Reed",0,12,New York,4,64,2,Astronomer,32914.16,7942.14,1,1,1,14
+1879,1879,2023-04-09 17:15:31,595.53,"Wong, Turner and Cole",1,13,San Diego,4,18,2,Magazine features editor,118269.73,7056.46,3,0,1,473
+1613,1613,2024-10-03 19:14:06,3257.39,"Garcia, Sweeney and Mcguire",0,7,Phoenix,4,19,1,Ophthalmologist,99203.53,13787.8,2,1,0,397
+2570,2570,2024-04-22 20:15:14,3479.51,"Baker, Arnold and Davis",0,1,San Diego,3,37,1,Fast food restaurant manager,141292.75,12973.39,3,0,1,117
+4806,4806,2024-04-14 16:58:58,3636.76,"Tapia, Bell and Richardson",0,7,San Diego,3,27,1,Records manager,108052.78,5174.06,1,0,1,304
+394,394,2023-03-17 05:15:18,2741.95,"Wheeler, Fernandez and James",0,4,Phoenix,5,61,1,Local government officer,97541.68,17902.27,3,1,0,158
+4669,4669,2024-11-25 15:43:27,656.22,Myers-Schwartz,0,10,San Jose,5,22,3,Futures trader,50198.05,15236.53,2,1,1,151
+5239,5239,2024-04-24 00:22:33,4566.46,Jimenez-Ward,1,7,Los Angeles,5,37,2,"Scientist, physiological",60449.75,5614.5,2,1,0,149
+2464,2464,2024-10-05 14:38:42,1746.14,Floyd-Carrillo,1,10,Chicago,2,59,3,Therapeutic radiographer,48733.68,9666.9,1,0,1,320
+4586,4586,2024-01-20 10:52:48,1073.57,Harris LLC,1,2,Los Angeles,5,37,2,Financial controller,47910.35,5132.55,3,0,0,103
+3533,3533,2024-06-24 03:18:31,2368.3,Cherry-Phillips,1,13,Los Angeles,3,30,1,Field trials officer,53469.76,6506.0,2,1,1,485
+4811,4811,2024-06-16 03:47:08,2217.81,Thompson Group,1,11,New York,2,23,2,Public relations account executive,123488.37,18328.12,2,0,1,174
+4158,4158,2024-10-10 18:09:33,4106.27,"Johnson, Mitchell and Ryan",0,9,Philadelphia,5,70,2,Newspaper journalist,133095.03,15755.59,3,0,0,26
+5090,5090,2023-05-09 15:44:55,3663.54,Bolton Group,1,5,San Jose,1,39,1,Biomedical scientist,65375.18,10553.47,2,1,0,1
+200,200,2024-01-22 05:59:24,4180.96,Gonzalez Ltd,0,9,Los Angeles,5,44,3,Trading standards officer,27585.19,13314.02,3,1,1,267
+4007,4007,2023-05-19 04:20:46,3875.48,"Davila, Murray and Hines",1,5,Philadelphia,5,53,3,Chiropractor,135079.34,12168.12,2,0,1,435
+3967,3967,2024-07-30 20:05:32,98.01,Martinez PLC,0,3,Los Angeles,3,41,3,"Research officer, government",124126.28,12241.54,1,0,0,353
+2898,2898,2024-05-02 20:41:25,4981.98,Perez-Evans,1,1,Los Angeles,2,55,2,Clinical molecular geneticist,73393.73,8510.77,2,1,0,2
+713,713,2023-02-22 10:49:14,4713.67,Smith Inc,0,13,Los Angeles,2,28,3,Claims inspector/assessor,122792.67,6125.02,3,0,1,96
+4153,4153,2024-01-29 01:05:16,53.57,"Parks, Sparks and White",1,3,Houston,3,49,1,Arts development officer,64146.13,16132.9,2,0,0,322
+246,246,2025-01-12 18:04:27,3582.38,Foley PLC,1,1,San Jose,4,23,3,Jewellery designer,142677.95,5603.09,1,0,0,158
+2857,2857,2024-04-12 03:00:17,4417.7,Valdez Group,1,10,Dallas,2,19,1,Osteopath,120662.46,5865.1,3,1,0,135
+5261,5261,2023-10-09 22:36:41,1974.37,"Davis, Thomas and Adams",0,14,Phoenix,3,43,3,Hotel manager,37588.24,17060.03,2,0,0,367
+1026,1026,2024-08-29 14:23:19,4503.15,Hardy Inc,0,13,San Diego,3,28,2,Medical secretary,32569.01,9714.71,1,1,0,10
+4180,4180,2024-11-07 16:06:48,3318.8,Garcia-Garcia,1,8,Chicago,4,21,3,Nutritional therapist,78040.21,17518.12,2,1,1,172
+4273,4273,2024-06-13 19:00:03,3683.95,"Cortez, Wilson and Shelton",0,14,New York,1,67,3,Secretary/administrator,48157.76,6712.51,1,1,0,487
+1778,1778,2023-08-08 11:20:10,613.76,Smith Inc,1,4,Philadelphia,4,52,3,Psychotherapist,126214.66,4902.81,1,0,1,100
+4772,4772,2024-05-01 08:09:28,4486.39,Miller-Russell,1,1,San Diego,3,44,1,Engineering geologist,27711.43,7452.76,2,0,1,475
+766,766,2023-04-25 03:54:54,4638.73,"Martinez, Welch and Bennett",0,11,Philadelphia,5,40,1,Insurance claims handler,85195.29,14049.87,3,0,0,158
+4236,4236,2023-12-05 04:02:31,4795.94,"Harris, Miller and Zimmerman",0,10,San Jose,4,31,2,"Nurse, learning disability",51066.95,10895.46,1,0,1,455
+3506,3506,2023-06-16 10:48:01,1178.82,"Brown, Young and Weiss",0,4,Chicago,2,44,2,"Administrator, charities/voluntary organisations",121379.69,5472.14,1,0,1,100
+2724,2724,2024-05-03 10:37:56,2512.69,Scott Inc,0,3,San Diego,2,53,1,Advice worker,66709.51,2545.33,2,1,1,38
+4715,4715,2023-12-10 02:38:41,2618.71,"Baker, Ellison and Garcia",1,4,Chicago,2,28,3,Ophthalmologist,92299.59,14790.62,3,0,1,305
+2472,2472,2024-02-04 10:37:24,1756.4,"Jackson, Beltran and Johnson",1,6,Dallas,4,24,1,"Journalist, magazine",109135.81,2099.62,2,1,0,427
+908,908,2024-05-17 02:52:54,3724.62,Mills LLC,0,9,Dallas,2,58,2,"Geneticist, molecular",102572.77,15208.95,2,1,0,77
+2410,2410,2024-06-13 02:51:37,3468.72,Fox PLC,1,7,Houston,1,46,1,Investment analyst,95229.56,7482.06,2,0,1,401
+3840,3840,2024-04-04 08:44:41,2922.93,Owens-Hayes,0,7,San Jose,4,60,1,"Designer, jewellery",35852.08,8419.43,1,1,0,473
+2136,2136,2024-02-03 03:19:06,2634.65,Harris-Rhodes,1,6,San Jose,1,60,1,Company secretary,135914.13,7133.11,3,0,0,416
+1477,1477,2024-01-23 07:07:07,3636.77,Wallace-Richardson,1,4,San Antonio,3,41,1,"Therapist, speech and language",80754.48,6110.61,1,1,0,245
+2025,2025,2025-01-17 19:38:33,4029.85,Villarreal-Mcpherson,1,1,San Jose,5,68,2,Furniture designer,30766.87,17485.53,1,1,1,416
